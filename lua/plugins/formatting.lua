@@ -11,8 +11,8 @@ return {
         markdown = { "prettier" },
         lua = { "stylua" },
         python = {
-          "ruff_format",
           "ruff_organize_imports",
+          "ruff_format",
         }, -- add "ruff_fix" to add autofixes
       },
       format_on_save = {

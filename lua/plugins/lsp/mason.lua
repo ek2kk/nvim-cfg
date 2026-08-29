@@ -6,6 +6,7 @@ return {
       ensure_installed = {
         "lua_ls",
         "ruff",
+        "ty",
         "bashls",
       },
     },
@@ -31,7 +32,6 @@ return {
       ensure_installed = {
         "prettier", -- prettier formatter
         "stylua", -- lua formatter
-        "ruff",
       },
     },
     dependencies = {
